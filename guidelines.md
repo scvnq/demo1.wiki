@@ -22,15 +22,16 @@ It is hard to get ML & DL model on those people who know nothing about the Codin
 
 ### Significance: 
 
-Up to this point we’ve been experimenting with training our model. But the deployed service is no longer going to do training - it’s going to generate new prediction by scoring the user’s input based on our model. So we’re going to do some preparation to convert this experiment from a training experiment to a predictive experiment.
+So far, we are still experimenting with our model. Our goal is that deployed servers can score user input requirements depend on our model without training and generate new predictions. Now we need to collect some relevant data and prepare for the experiment, in order to change this experiment into a prediction experiment.
+
+We will use “lexi-keyword” for searching the best model in terms of picking the one has best accuracy. Like when the users typing “sement”, it will return a ranked list of models in the searching bar. Thinking of enhance the UI interface for user-oriented, we will get Ajax and angular features in those design.
 
 ### Blueprint:
 
  This is a three-step process:
-
-1.Remove one of the models
-2.Convert the training experiment we’ve created into a predictive experiment
-3.Deployed the predictive experiment as a web service
+1. Prepare the layout of the multi-responsive website.
+2. Deploying the model on it, and point to a specific area.
+3. User functionality focus in JS files.
 
 Assuming all the following ref. or API gonna be concerned:
 
@@ -66,6 +67,5 @@ https://towardsdatascience.com/simple-deployment-of-web-app-ml-model-apis-tutori
 [6]. An example
 
 https://www.quora.com/What-is-the-easiest-way-to-deploy-a-machine-learning-model-say-a-regression-for-production
-
 
 
