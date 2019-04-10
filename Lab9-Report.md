@@ -1,10 +1,10 @@
 # Lab9 Report
-## # Students Information
+##  Students Information
 Tiancheng Xie , ID:25
 
 Chen Sun , ID:23
 
-## # Goal:
+##  Goal:
 •Create aLogin PageUsing PUG Template Engine.
 
 •On Click of login button display details of user by retrieving from Cookie in NodeJS. 
@@ -45,3 +45,6 @@ jump to home.page
 
 cookie
 ![](https://github.com/scvnq/demo1/blob/master/L9/Screen%20Shot%202019-04-09%20at%208.28.35%20PM.png)
+
+## Conclusion:
+The pug template engine is flexible and interesting for converting templates into HTML files. It is worth learning and studying.
