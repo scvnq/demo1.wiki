@@ -29,5 +29,9 @@ Provide deployed application link in wiki.
 ## Result
 Link:https://labs10.herokuapp.com/
 ![](https://github.com/scvnq/demo1/blob/master/l10/Screen%20Shot%202019-04-15%20at%209.22.25%20PM.png)
+home.page
+![](https://github.com/scvnq/demo1/blob/master/L9/Screen%20Shot%202019-04-09%20at%208.27.49%20PM.png)
+cookie.page
+![](https://github.com/scvnq/demo1/blob/master/L9/Screen%20Shot%202019-04-09%20at%208.28.35%20PM.png)
 ## Conclusion:
 How to use heroku to deploy the project.This is a convenient and practical method
